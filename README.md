@@ -4,7 +4,7 @@
 
 ## Privacy Policy
 
-**Effective date:** 1 June 2025 · **Last updated:** 7 December 2026  
+**Effective date:** 1 June 2025 · **Last updated:** 10 December 2026  
 **App:** Time to Pause: Symptom Tracker · **Developer:** APK Studio
 
 ---
@@ -21,13 +21,13 @@ Time to Pause is a guided breathing app with a private symptom diary. There are 
 - Display preferences, such as appearance (system, light or dark), the order of the Track sections, which sections are open on Track and Customise symptoms, and which lines, events and activities you hide from the charts
 - Reminder settings: whether the monthly export reminder is on and the day it started, the time of the daily symptom reminder, and whether the app has already suggested saving a copy of your diary
 - Your symptom diary: daily severity scores, any symptoms or categories you add, hide or archive, and events you add to your trends (a name, a start date and an optional end date, such as a course of medication)
-- Heart rate and blood pressure readings you enter, with the position they were taken in (lying, sitting or standing), and the date and time
+- Heart rate and blood pressure readings you enter, with the position they were taken in (lying, sitting or standing), the date and time, and whether you noted that your monitor showed an irregular heartbeat sign
 - Temperature readings you enter, with the date, time and unit (°C or °F), and the unit you chose for showing them
 - Activities you log: a name, the date and, if you add them, the type (physical, mental, social or emotional), how many minutes it took, peak heart rate, effort and fatigue straight after
 
 This data never leaves your device. It is not sent to us, to any server, cloud service or third party, and it is not included in the usage statistics.
 
-**Exported reports and data.** If you choose Export trends on the Log or Trends tab, the app makes a PDF of the charts (with any events, your heart rate, blood pressure and temperature readings and your activities, with any symptoms logged worse after them, if you include them), or CSV tables of your scores, readings and activities, for the dates and symptoms you select, on your device. A temporary copy is kept in the app's private cache and replaced by your next export. The file only leaves your device when you choose where to send or save it in Android's share sheet; from then on it is handled by the app or service you picked.
+**Exported reports and data.** If you choose Export trends on the Log or Trends tab, the app makes a PDF of the charts (with any events, your heart rate, blood pressure and temperature readings and your activities, with any symptoms logged higher after them, if you include them), or CSV tables of your scores, readings and activities, for the dates and symptoms you select, on your device. A temporary copy is kept in the app's private cache and replaced by your next export. The file only leaves your device when you choose where to send or save it in Android's share sheet; from then on it is handled by the app or service you picked.
 
 **Uploaded data.** If you choose Upload previous data, the app reads the CSV file you pick on your device and saves its dates and scores in your symptom diary, along with any new symptoms you choose to add from it. The file itself is not kept or sent anywhere.
 
@@ -80,7 +80,7 @@ Anonymous usage statistics are kept by Google Firebase Analytics for the retenti
 
 ### Health Information
 
-Time to Pause is not a medical device. The symptom diary, the activities you log and the heart rate, blood pressure and temperature readings are for your own notes; they are not a diagnosis or a substitute for professional advice, and they are never sent anywhere. The app shows the heart rate, blood pressure and temperature you enter but does not interpret them or say whether they are normal or a fever. When the symptoms you score are logged worse in the 3 days after an activity you logged, the app notes this, worked out on your device from your own scores; it shows that they came close together in time, not that one caused the other, and it is not a diagnosis.
+Time to Pause is not a medical device. The symptom diary, the activities you log and the heart rate, blood pressure and temperature readings are for your own notes; they are not a diagnosis or a substitute for professional advice, and they are never sent anywhere. The app shows the heart rate, blood pressure and temperature you enter but does not interpret them or say whether they are normal or a fever. When the symptoms you score are logged higher on the day of an activity you logged or the day after, the app notes this, worked out on your device from your own scores; it shows that they came close together in time, not that one caused the other, and it is not a diagnosis.
 
 ---
 
