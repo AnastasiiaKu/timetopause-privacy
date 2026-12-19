@@ -4,27 +4,29 @@
 
 ## Privacy Policy
 
-**Effective date:** 1 June 2025 · **Last updated:** 13 December 2026  
+**Effective date:** 19 December 2026  
 **App:** Time to Pause: Symptom Tracker · **Developer:** APK Studio
 
 ---
 
 ### Overview
 
-Time to Pause is a guided breathing app with a private symptom diary. There are no accounts, no sign-ins and no ads. Your breathing preferences and your symptom diary are stored only on your device. The app sends anonymous usage statistics, described below.
+Time to Pause is a private symptom tracker for chronic and fluctuating conditions. You can log daily symptom scores, activities, heart rate, blood pressure, temperature and period days, see them as charts, and export a report for your doctor. It also includes a Breathe tab with guided breathing exercises.
+
+There are no accounts, no sign-ins and no ads. Your symptom diary and everything you track are stored only on your device. The app sends anonymous usage statistics, described below.
 
 ---
 
 ### Data Stored Only on Your Device
 
-- Your breathing pattern and number of cycles
-- Display preferences, such as appearance (system, light or dark), the order of the symptom sections, which sections are open on Log and Customise symptoms, whether Trends shows charts or a grid, whether a one-time hint (such as the one showing that symptom names can be dragged) has already been shown, and which lines, events, activities and period days you hide from the charts
-- Period days, if you use Add or edit period: the days you log as period days and, if you answer them, the set-up questions (whether you use hormonal contraception, whether your cycles are regular, your usual cycle and period length). Estimates of your next period and ovulation are worked out on your device from these and are not stored or sent anywhere
-- Reminder settings: whether the monthly export reminder is on and the day it started, the time of the daily symptom reminder, and whether the app has already suggested saving a copy of your diary
 - Your symptom diary: daily severity scores, any symptoms or categories you add, hide or archive, and events you add to your trends (a name, a start date and an optional end date, such as a course of medication)
+- Activities you log: a name, the date and, if you add them, the type (physical, mental, social or emotional), how many minutes it took, peak heart rate, effort and fatigue straight after
 - Heart rate and blood pressure readings you enter, with the position they were taken in (lying, sitting or standing), the date and time, and whether you noted that your monitor showed an irregular heartbeat sign
 - Temperature readings you enter, with the date, time and unit (°C or °F), and the unit you chose for showing them
-- Activities you log: a name, the date and, if you add them, the type (physical, mental, social or emotional), how many minutes it took, peak heart rate, effort and fatigue straight after
+- Period days, if you use Add or edit period: the days you log as period days and, if you answer them, the set-up questions (whether you use hormonal contraception, whether your cycles are regular, your usual cycle and period length). Estimates of your next period and ovulation are worked out on your device from these and are not stored or sent anywhere
+- Reminder settings: whether the monthly export reminder is on and the day it started, the time of the daily symptom reminder, and whether the app has already suggested saving a copy of your diary or rating the app on Google Play
+- Display preferences, such as appearance (system, light or dark), the order of the symptom sections, which sections are open on Log and Customise symptoms, whether Trends shows charts or a grid, whether a one-time hint (such as the one showing that symptom names can be dragged) has already been shown, and which lines, events, activities and period days you hide from the charts
+- Your breathing pattern and number of cycles
 
 This data never leaves your device. It is not sent to us, to any server, cloud service or third party, and it is not included in the usage statistics.
 
@@ -110,6 +112,8 @@ If we update this privacy policy, the revised version will be posted at this URL
 Time to Pause is provided "as is" for personal, non-commercial use, without warranties of any kind. APK Studio is not liable for data loss or any direct or indirect damages arising from use of the app.
 
 Reminders depend on your phone's settings and battery saving, and may arrive late or not at all. Please don't rely on them for anything time-critical, such as medication.
+
+Period, ovulation and fertile-window estimates are approximate. Don't rely on them to prevent or plan a pregnancy or for any medical decision.
 
 You may not reverse-engineer, modify, or redistribute the app without permission. By using Time to Pause you acknowledge that you have read and understood these terms.
 
