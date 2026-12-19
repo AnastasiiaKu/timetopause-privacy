@@ -15,7 +15,7 @@ Time to Pause is a private symptom tracker for chronic and fluctuating condition
 
 There are no accounts, no sign-ins and no ads. Your symptom diary and everything you track are stored only on your device. The app sends anonymous usage statistics, described below.
 
-[Time to Pause: Symptom Tracker]([https://policies.google.com/privacy](https://play.google.com/store/apps/details?id=com.apkstudio.timetopause)
+[Time to Pause: Symptom Tracker](https://play.google.com/store/apps/details?id=com.apkstudio.timetopause)
 
 ---
 
