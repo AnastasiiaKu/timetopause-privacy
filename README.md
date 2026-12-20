@@ -4,7 +4,7 @@
 
 ## Privacy Policy
 
-**Effective date:** 19 December 2026  
+**Effective date:** 20 December 2026  
 **App:** Time to Pause: Symptom Tracker · **Developer:** APK Studio
 
 ---
@@ -33,6 +33,8 @@ There are no accounts, no sign-ins and no ads. Your symptom diary and everything
 This data never leaves your device. It is not sent to us, to any server, cloud service or third party, and it is not included in the usage statistics.
 
 **Exported reports and data.** If you choose Export trends on the Log or Trends tab, the app makes a PDF of the charts (with any events, your heart rate, blood pressure and temperature readings, your activities, with any symptoms logged higher after them, and your logged period days, if you include them), or CSV tables of your scores, readings, activities and period days, for the dates and symptoms you select, on your device. A temporary copy is kept in the app's private cache and replaced by your next export. The file only leaves your device when you choose where to send or save it in Android's share sheet; from then on it is handled by the app or service you picked.
+
+**AI prompts.** In Export trends you can also choose AI prompt, and on the Trends tab each chart has a copy button. The app then writes a text prompt on your device with the scores, readings, events, activities and period days for the dates and sections you chose, and a question for an AI assistant. The app does not send it to any AI service. It goes to your phone's clipboard when you tap Copy, or to the app you pick in Android's share sheet when you tap Share to app. Once you paste or share it, the AI app or service you chose receives this health information and handles it under its own terms and privacy policy, not ours. Other apps on your phone may be able to read the clipboard until you copy something else.
 
 **Uploaded data.** If you choose Upload previous data, the app reads the CSV file you pick on your device and saves its dates and scores in your symptom diary, along with any new symptoms you choose to add from it. The file itself is not kept or sent anywhere.
 
@@ -85,7 +87,7 @@ Anonymous usage statistics are kept by Google Firebase Analytics for the retenti
 
 ### Health Information
 
-Time to Pause is not a medical device. The symptom diary, the activities you log and the heart rate, blood pressure and temperature readings are for your own notes; they are not a diagnosis or a substitute for professional advice, and they are never sent anywhere. The app shows the heart rate, blood pressure and temperature you enter but does not interpret them or say whether they are normal or a fever. When the symptoms you score are logged higher on the day of an activity you logged or the day after, the app notes this, worked out on your device from your own scores; it shows that they came close together in time, not that one caused the other, and it is not a diagnosis.
+Time to Pause is not a medical device. The symptom diary, the activities you log and the heart rate, blood pressure and temperature readings are for your own notes; they are not a diagnosis or a substitute for professional advice, and they are never sent anywhere. The app shows the heart rate, blood pressure and temperature you enter but does not interpret them or say whether they are normal or a fever. When the symptoms you score are logged higher on the day of an activity you logged or the day after, the app notes this, worked out on your device from your own scores; it shows that they came close together in time, not that one caused the other, and it is not a diagnosis. Answers from an AI app you paste a prompt into come from that app, not from Time to Pause; they are not a diagnosis or medical advice, and can be wrong.
 
 Period days are for showing next to your symptoms. The estimated next period, ovulation and fertile window are rough guesses from the days you log and your answers; they are not a form of contraception, not a way to plan or avoid pregnancy, and not medical advice. Period data is never sent anywhere.
 
@@ -116,6 +118,8 @@ Time to Pause is provided "as is" for personal, non-commercial use, without warr
 Reminders depend on your phone's settings and battery saving, and may arrive late or not at all. Please don't rely on them for anything time-critical, such as medication.
 
 Period, ovulation and fertile-window estimates are approximate. Don't rely on them to prevent or plan a pregnancy or for any medical decision.
+
+AI apps you choose to share a prompt with are not part of Time to Pause, and we aren't responsible for what they say or do with your data. Check anything they tell you with a health professional before you act on it.
 
 You may not reverse-engineer, modify, or redistribute the app without permission. By using Time to Pause you acknowledge that you have read and understood these terms.
 
