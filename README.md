@@ -4,7 +4,7 @@
 
 ## Privacy Policy
 
-**Effective date:** 20 December 2026  
+**Effective date:** 24 December 2026  
 **App:** Time to Pause: Symptom Tracker · **Developer:** APK Studio
 
 ---
@@ -26,17 +26,24 @@ There are no accounts, no sign-ins and no ads. Your symptom diary and everything
 - Heart rate and blood pressure readings you enter, with the position they were taken in (lying, sitting or standing), the date and time, and whether you noted that your monitor showed an irregular heartbeat sign
 - Temperature readings you enter, with the date, time and unit (°C or °F), and the unit you chose for showing them
 - Period days, if you use Add or edit period: the days you log as period days and, if you answer them, the set-up questions (whether you use hormonal contraception, whether your cycles are regular, your usual cycle and period length). Estimates of your next period and ovulation are worked out on your device from these and are not stored or sent anywhere
+- Your answers to Set up my log, if you give them: which conditions you live with or think you might (such as Long COVID or ME/CFS), whether your symptoms get worse after effort (PEM / PESE), when a crash usually starts, and whether you have periods or symptoms of perimenopause or menopause. They are used on your device to suggest sections for your log and to set how many days after an activity Trends looks. They are not included in exports and are never sent anywhere
 - Reminder settings: whether the monthly export reminder is on and the day it started, the time of the daily symptom reminder, and whether the app has already suggested saving a copy of your diary or rating the app on Google Play
 - Display preferences, such as appearance (system, light or dark), the order of the symptom sections, which sections are open on Log and Customise symptoms, whether Trends shows charts or a grid, whether a one-time hint (such as the one showing that symptom names can be dragged) has already been shown, and which lines, events, activities and period days you hide from the charts
 - Your breathing pattern and number of cycles
 
-This data never leaves your device. It is not sent to us, to any server, cloud service or third party, and it is not included in the usage statistics.
+This data stays on your device unless you choose to export or share it, or move it to a new phone yourself. It is not sent to us, to any server, cloud service or third party, and it is not included in the usage statistics.
 
 **Exported reports and data.** If you choose Export trends on the Log or Trends tab, the app makes a PDF of the charts (with any events, your heart rate, blood pressure and temperature readings, your activities, with any symptoms logged higher after them, and your logged period days, if you include them), or CSV tables of your scores, readings, activities and period days, for the dates and symptoms you select, on your device. A temporary copy is kept in the app's private cache and replaced by your next export. The file only leaves your device when you choose where to send or save it in Android's share sheet; from then on it is handled by the app or service you picked.
 
 **AI prompts.** In Export trends you can also choose AI prompt, and on the Trends tab each chart has a copy button. The app then writes a text prompt on your device with the scores, readings, events, activities and period days for the dates and sections you chose, and a question for an AI assistant. The app does not send it to any AI service. It goes to your phone's clipboard when you tap Copy, or to the app you pick in Android's share sheet when you tap Share to app. Once you paste or share it, the AI app or service you chose receives this health information and handles it under its own terms and privacy policy, not ours. Other apps on your phone may be able to read the clipboard until you copy something else.
 
 **Uploaded data.** If you choose Upload previous data, the app reads the CSV file you pick on your device and saves its dates and scores in your symptom diary, along with any new symptoms you choose to add from it. The file itself is not kept or sent anywhere.
+
+---
+
+### Backup and Changing Phones
+
+From version 2.37.0, the app keeps your data out of Android's cloud backup (the one saved to your Google account). If your phone is lost or reset, your diary can't be restored from there, so save a copy with Export trends now and then. When you set up a new phone directly from your old one, Android may copy the app's data from phone to phone; it doesn't go through us. If you used an earlier version with Google backup turned on, a copy of the app's data may have been saved to your own Google account. We never had access to it, and you can delete it in your Google account's backup settings.
 
 ---
 
@@ -68,7 +75,7 @@ Optional tips are processed by Google Play. We receive confirmation that a tip w
 
 ### Data Retention and Deletion
 
-Data on your device stays there for as long as the app is installed. **When you uninstall the app, Android permanently deletes it.** You can also clear it at any time in Settings > Apps > Time to Pause > Storage > Clear data. Removing a symptom or category you added (in Customise symptoms) deletes it and its past scores. A heart rate, blood pressure or temperature reading, or an activity, can be deleted from its day on the Log tab. Period days and set-up answers can be deleted all at once on the Period page (⋮ > Delete all period data), or a day at a time with Edit period days.
+Data on your device stays there for as long as the app is installed. **When you uninstall the app, Android permanently deletes it.** You can also clear it at any time in Settings > Apps > Time to Pause > Storage > Clear data. Removing a symptom or category you added (in Customise symptoms) deletes it and its past scores. A heart rate, blood pressure or temperature reading, or an activity, can be deleted from its day on the Log tab. Period days and set-up answers can be deleted all at once on the Period page (⋮ > Delete all period data), or a day at a time with Edit period days. Your answers to Set up my log can be deleted in Settings > Your profile > Delete my answers.
 
 Anonymous usage statistics are kept by Google Firebase Analytics for the retention period set for our Analytics account, and then deleted automatically.
 
@@ -87,7 +94,7 @@ Anonymous usage statistics are kept by Google Firebase Analytics for the retenti
 
 ### Health Information
 
-Time to Pause is not a medical device. The symptom diary, the activities you log and the heart rate, blood pressure and temperature readings are for your own notes; they are not a diagnosis or a substitute for professional advice, and they are never sent anywhere. The app shows the heart rate, blood pressure and temperature you enter but does not interpret them or say whether they are normal or a fever. When the symptoms you score are logged higher on the day of an activity you logged or the day after, the app notes this, worked out on your device from your own scores; it shows that they came close together in time, not that one caused the other, and it is not a diagnosis. Answers from an AI app you paste a prompt into come from that app, not from Time to Pause; they are not a diagnosis or medical advice, and can be wrong.
+Time to Pause is not a medical device. The symptom diary, the activities you log and the heart rate, blood pressure and temperature readings are for your own notes; they are not a diagnosis or a substitute for professional advice, and the app never sends them anywhere unless you export or share them. The app shows the heart rate, blood pressure and temperature you enter but does not interpret them or say whether they are normal or a fever. When the symptoms you score are logged higher on the day of an activity you logged or the day after (or the two days after, if you told the app your crashes start 2 or more days later), the app notes this, worked out on your device from your own scores; it shows that they came close together in time, not that one caused the other, and it is not a diagnosis. The set-up questions about conditions and post-exertional symptoms only choose which sections show; the app does not diagnose, and you don't need a diagnosis to answer them. Answers from an AI app you paste a prompt into come from that app, not from Time to Pause; they are not a diagnosis or medical advice, and can be wrong.
 
 Period days are for showing next to your symptoms. The estimated next period, ovulation and fertile window are rough guesses from the days you log and your answers; they are not a form of contraception, not a way to plan or avoid pregnancy, and not medical advice. Period data is never sent anywhere.
 
